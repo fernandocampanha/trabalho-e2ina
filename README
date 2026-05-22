@@ -10,6 +10,6 @@ O estudo visa classificar o estado de saúde dos envolvidos baseado na qualidade
 
 A ideia é desenvolver um modelo que receberá dados de um wearable, por exemplo um smart watch, e com base nas métricas coletadas avaliar a qualidade do sono da pessoa
 
-Vamos utilizar um algoritmo de classificação e um de predição.
+Vamos utilizar um algoritmos de classificação e de predição.
 
 https://www.kaggle.com/datasets/mohankrishnathalla/sleep-health-and-daily-performance-dataset
